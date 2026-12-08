@@ -1,0 +1,38 @@
+{
+  "labels": [
+    {
+      "group": "G1",
+      "label": "Anterior olfactory",
+      "short_label": "Olfactory",
+      "leading_class": "OEC",
+      "leading_sections": 28,
+      "n_sections": 30
+    },
+    {
+      "group": "G2",
+      "label": "Forebrain GABAergic",
+      "short_label": "Forebrain",
+      "leading_class": "CNU-LGE GABA",
+      "leading_sections": 23,
+      "n_sections": 41
+    },
+    {
+      "group": "G3",
+      "label": "Central hippocampal",
+      "short_label": "Hippocampal",
+      "leading_class": "DG-IMN Glut",
+      "leading_sections": 28,
+      "n_sections": 30
+    },
+    {
+      "group": "G4",
+      "label": "Posterior cerebellar",
+      "short_label": "Cerebellar",
+      "leading_class": "CB Glut/GABA",
+      "leading_sections": 37,
+      "n_sections": 46
+    }
+  ],
+  "assignment": "regional signatures interpreted from AP position and leading native cell classes after segmentation",
+  "taxonomy_source": "https://doi.org/10.1038/s41586-023-06812-z"
+}

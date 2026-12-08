@@ -1,0 +1,14 @@
+{
+  "grouping": "AP-contiguous segmentation by exact dynamic programming",
+  "input": "AP coordinate specifies order; mean-centered profile W2 specifies within-segment dispersion. Population identities do not enter fitting.",
+  "number_of_regions": 4,
+  "number_choice": "four retained at user request; minimum ten sections per segment; no tuning to maximize biological enrichment",
+  "boundary_midpoints_mm": [
+    2.2303530263565294,
+    6.127767950897921,
+    9.054190555439764
+  ],
+  "within_segment_profile_dispersion": 0.27446517240153645,
+  "interpretation": "Exploratory profile-informed AP bands, developed after visual inspection and author guidance near 6 mm; not coordinate-only clustering, blinded anatomy recovery, or validated anatomical boundaries. Coordinates are atlas-estimated slicing positions, not bregma.",
+  "sensitivity": "All full/centered/standardized descriptors with min-segment sizes 10/15/20 and six centered graph/eligibility combinations retained."
+}

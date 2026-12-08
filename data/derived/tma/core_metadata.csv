@@ -1,0 +1,273 @@
+array,core,type,tumor,patient,marker
+tTMA1,1,Bladder,1.0,BlC-1,False
+tTMA1,2,Bladder,1.0,BlC-1,False
+tTMA1,3,Bladder,1.0,BlC-1,False
+tTMA1,4,Bladder,0.0,BlC-1,False
+tTMA1,5,Bladder,0.0,BlC-1,False
+tTMA1,6,Bladder,1.0,BlC-2,False
+tTMA1,7,Bladder,1.0,BlC-2,False
+tTMA1,8,Bladder,1.0,BlC-2,False
+tTMA1,9,Bladder,1.0,BlC-3,False
+tTMA1,10,Bladder,1.0,BlC-3,False
+tTMA1,11,Bladder,1.0,BlC-5,False
+tTMA1,12,Bladder,1.0,BlC-5,False
+tTMA1,13,Bladder,0.0,BlC-4,False
+tTMA1,14,Bladder,0.0,BlC-4,False
+tTMA1,15,Bladder,1.0,BlC-4,False
+tTMA1,16,Bladder,1.0,BlC-4,False
+tTMA1,17,Bladder,1.0,BlC-4,False
+tTMA1,18,Bladder,0.0,BlC-3,False
+tTMA1,19,Bladder,0.0,BlC-3,False
+tTMA1,20,Bladder,1.0,BlC-3,False
+tTMA1,21,Bladder,1.0,BlC-5,False
+tTMA1,22,Colorectal,1.0,CRC-1,False
+tTMA1,23,Colorectal,1.0,CRC-1,False
+tTMA1,24,Colorectal,1.0,CRC-1,False
+tTMA1,25,Colorectal,0.0,CRC-1,False
+tTMA1,26,Colorectal,0.0,CRC-1,False
+tTMA1,27,Colorectal,1.0,CRC-2,False
+tTMA1,28,Colorectal,1.0,CRC-2,False
+tTMA1,29,Colorectal,1.0,CRC-2,False
+tTMA1,30,Colorectal,0.0,CRC-2,False
+tTMA1,31,Colorectal,0.0,CRC-4,False
+tTMA1,32,Colorectal,1.0,CRC-4,False
+tTMA1,33,Colorectal,1.0,CRC-4,False
+tTMA1,34,Colorectal,1.0,CRC-4,False
+tTMA1,35,Colorectal,0.0,CRC-3,False
+tTMA1,36,Colorectal,0.0,CRC-3,False
+tTMA1,37,Colorectal,1.0,CRC-3,False
+tTMA1,38,Colorectal,1.0,CRC-3,False
+tTMA1,39,Colorectal,1.0,CRC-3,False
+tTMA1,40,Colorectal,0.0,CRC-2,False
+tTMA1,41,Colorectal,0.0,CRC-4,False
+tTMA1,42,Colorectal,1.0,CRC-5,False
+tTMA1,43,Colorectal,1.0,CRC-5,False
+tTMA1,44,Colorectal,1.0,CRC-5,False
+tTMA1,45,Colorectal,0.0,CRC-5,False
+tTMA1,46,Colorectal,0.0,CRC-5,False
+tTMA1,47,Colorectal,1.0,CRC-6,False
+tTMA1,48,Colorectal,1.0,CRC-6,False
+tTMA1,49,Colorectal,1.0,CRC-6,False
+tTMA1,50,Head and neck,1.0,HNSCC-1,False
+tTMA1,51,Head and neck,1.0,HNSCC-3,False
+tTMA1,52,Head and neck,0.0,HNSCC-2,False
+tTMA1,53,Head and neck,0.0,HNSCC-2,False
+tTMA1,54,Head and neck,1.0,HNSCC-2,False
+tTMA1,55,Head and neck,1.0,HNSCC-2,False
+tTMA1,56,Head and neck,1.0,HNSCC-2,False
+tTMA1,57,Head and neck,0.0,HNSCC-1,False
+tTMA1,58,Head and neck,0.0,HNSCC-1,False
+tTMA1,59,Head and neck,1.0,HNSCC-1,False
+tTMA1,60,Head and neck,1.0,HNSCC-1,False
+tTMA1,61,Head and neck,1.0,HNSCC-3,False
+tTMA1,62,Head and neck,1.0,HNSCC-3,False
+tTMA1,63,Head and neck,0.0,HNSCC-3,False
+tTMA1,64,Head and neck,0.0,HNSCC-3,False
+tTMA1,65,Head and neck,1.0,HNSCC-4,False
+tTMA1,66,Head and neck,1.0,HNSCC-4,False
+tTMA1,67,Head and neck,1.0,HNSCC-4,False
+tTMA1,68,Head and neck,0.0,HNSCC-4,False
+tTMA1,69,Head and neck,0.0,HNSCC-4,False
+tTMA1,70,Head and neck,1.0,HNSCC-5,False
+tTMA1,71,Melanoma,1.0,Mel-2,False
+tTMA1,72,Melanoma,0.0,Mel-1,False
+tTMA1,73,Melanoma,0.0,Mel-1,False
+tTMA1,74,Melanoma,1.0,Mel-1,False
+tTMA1,75,Melanoma,1.0,Mel-1,False
+tTMA1,76,Melanoma,1.0,Mel-1,False
+tTMA1,77,Head and neck,0.0,HNSCC-5,False
+tTMA1,78,Head and neck,0.0,HNSCC-5,False
+tTMA1,79,Head and neck,1.0,HNSCC-5,False
+tTMA1,80,Head and neck,1.0,HNSCC-5,False
+tTMA1,81,Melanoma,1.0,Mel-2,False
+tTMA1,82,Melanoma,1.0,Mel-2,False
+tTMA1,83,Melanoma,0.0,Mel-2,False
+tTMA1,84,Melanoma,0.0,Mel-2,False
+tTMA1,85,Melanoma,1.0,Mel-3,False
+tTMA1,86,Melanoma,1.0,Mel-3,False
+tTMA1,87,Melanoma,1.0,Mel-3,False
+tTMA1,88,Melanoma,1.0,Mel-4,False
+tTMA1,89,Melanoma,1.0,Mel-4,False
+tTMA1,90,Melanoma,1.0,Mel-4,False
+tTMA1,91,Breast,1.0,BrC-3,False
+tTMA1,92,Breast,1.0,BrC-3,False
+tTMA1,93,Breast,0.0,BrC-2,False
+tTMA1,94,Breast,0.0,BrC-2,False
+tTMA1,95,Breast,1.0,BrC-2,False
+tTMA1,96,Breast,1.0,BrC-2,False
+tTMA1,97,Breast,1.0,BrC-2,False
+tTMA1,98,Breast,1.0,BrC-1,False
+tTMA1,99,Breast,1.0,BrC-1,False
+tTMA1,100,Breast,1.0,BrC-1,False
+tTMA1,101,Breast,1.0,BrC-3,False
+tTMA1,102,Breast,0.0,BrC-3,False
+tTMA1,103,Breast,0.0,BrC-3,False
+tTMA1,104,Breast,1.0,BrC-4,False
+tTMA1,105,Breast,1.0,BrC-4,False
+tTMA1,106,Breast,1.0,BrC-4,False
+tTMA1,107,Breast,0.0,BrC-4,False
+tTMA1,108,Breast,0.0,BrC-4,False
+tTMA1,109,Lung,1.0,NSCLC-1,False
+tTMA1,110,Lung,1.0,NSCLC-1,False
+tTMA1,111,Lung,1.0,NSCLC-3,False
+tTMA1,112,Lung,1.0,NSCLC-3,False
+tTMA1,113,Lung,0.0,NSCLC-2,False
+tTMA1,114,Lung,0.0,NSCLC-2,False
+tTMA1,115,Lung,1.0,NSCLC-2,False
+tTMA1,116,Lung,1.0,NSCLC-2,False
+tTMA1,117,Lung,1.0,NSCLC-2,False
+tTMA1,118,Lung,0.0,NSCLC-1,False
+tTMA1,119,Lung,0.0,NSCLC-1,False
+tTMA1,120,Lung,1.0,NSCLC-1,False
+tTMA1,121,Lung,1.0,NSCLC-3,False
+tTMA1,122,Lung,0.0,NSCLC-3,False
+tTMA1,123,Lung,0.0,NSCLC-3,False
+tTMA1,124,Lung,1.0,NSCLC-4,False
+tTMA1,125,Lung,1.0,NSCLC-4,False
+tTMA1,126,Lung,1.0,NSCLC-4,False
+tTMA1,127,Lung,0.0,NSCLC-4,False
+tTMA1,128,Lung,0.0,NSCLC-4,False
+tTMA1,129,Lung,1.0,NSCLC-5,False
+tTMA1,130,Lung,1.0,NSCLC-5,False
+tTMA1,131,Ovarian,1.0,OvC-1,False
+tTMA1,132,Ovarian,1.0,OvC-1,False
+tTMA1,133,Lung,0.0,NSCLC-4,False
+tTMA1,134,Lung,0.0,NSCLC-4,False
+tTMA1,135,Lung,1.0,NSCLC-4,False
+tTMA1,136,Lung,1.0,NSCLC-3,False
+tTMA1,137,Lung,1.0,NSCLC-3,False
+tTMA1,138,Lung,0.0,NSCLC-3,False
+tTMA1,139,Lung,0.0,NSCLC-4,False
+tTMA1,140,Lung,1.0,NSCLC-4,False
+tTMA1,141,Ovarian,1.0,OvC-4,False
+tTMA1,142,Ovarian,1.0,OvC-1,False
+tTMA1,143,Ovarian,1.0,OvC-5,False
+tTMA1,144,Ovarian,1.0,OvC-5,False
+tTMA1,145,Ovarian,1.0,OvC-5,False
+tTMA1,146,Ovarian,1.0,OvC-5,False
+tTMA1,147,Ovarian,1.0,OvC-5,False
+tTMA1,148,Ovarian,1.0,OvC-6,False
+tTMA1,149,Ovarian,1.0,OvC-6,False
+tTMA1,150,Ovarian,1.0,OvC-6,False
+tTMA1,151,Tonsil,0.0,Tonsil-1,False
+tTMA1,152,Tonsil,0.0,Tonsil-1,False
+tTMA1,153,Ovarian,1.0,OvC-6,False
+tTMA1,154,Ovarian,1.0,OvC-6,False
+tTMA1,155,Ovarian,1.0,OvC-6,False
+tTMA1,156,Ovarian,0.0,OvC-5,False
+tTMA1,157,Ovarian,0.0,OvC-5,False
+tTMA1,158,Ovarian,1.0,OvC-5,False
+tTMA1,159,Ovarian,1.0,OvC-5,False
+tTMA1,160,Ovarian,1.0,OvC-5,False
+tTMA1,161,Tonsil,0.0,Tonsil-1,False
+tTMA1,162,Tonsil,0.0,Tonsil-2,False
+tTMA1,163,Tonsil,0.0,Tonsil-2,False
+tTMA1,164,Tonsil,0.0,Tonsil-2,False
+tTMA1,165,Tonsil,0.0,Tonsil-3,False
+tTMA1,166,Tonsil,0.0,Tonsil-3,False
+tTMA1,167,Tonsil,0.0,Tonsil-3,False
+tTMA1,168,Lymph node,0.0,Lymph node-1,False
+tTMA1,169,Lymph node,0.0,Lymph node-1,False
+tTMA1,170,Lymph node,0.0,Lymph node-1,False
+tTMA1,171,Marker,,,True
+tTMA1,172,Marker,,,True
+tTMA1,173,Marker,,,True
+tTMA2,1,Prostate cancer,,Prostate cancer-1,False
+tTMA2,2,Prostate cancer,,Prostate cancer-1,False
+tTMA2,3,Prostate cancer,,Prostate cancer-2,False
+tTMA2,4,BlC,,BlC-1,False
+tTMA2,5,BlC,,BlC-1,False
+tTMA2,6,BlC,,BlC-2,False
+tTMA2,7,CRC,,CRC-1,False
+tTMA2,8,CRC,,CRC-2,False
+tTMA2,9,CRC,,CRC-2,False
+tTMA2,10,Pancreatic cancer,,Pancreatic cancer-1,False
+tTMA2,11,Pancreatic cancer,,Pancreatic cancer-2,False
+tTMA2,12,Pancreatic cancer,,Pancreatic cancer-2,False
+tTMA2,13,OvC,,OvC-1,False
+tTMA2,14,OvC,,OvC-2,False
+tTMA2,15,OvC,,OvC-2,False
+tTMA2,16,Renal cancer,,Renal cancer-1,False
+tTMA2,17,Renal cancer,,Renal cancer-2,False
+tTMA2,18,Renal cancer,,Renal cancer-2,False
+tTMA2,19,Liver cancer,,Liver cancer-1,False
+tTMA2,20,Liver cancer,,Liver cancer-1,False
+tTMA2,21,Liver cancer,,Liver cancer-1,False
+tTMA2,22,Thyroid cancer,,Thyroid cancer-1,False
+tTMA2,23,Thyroid cancer,,Thyroid cancer-1,False
+tTMA2,24,Thyroid cancer,,Thyroid cancer-1,False
+tTMA2,25,Lymphoma (Hodgkin's),,Lymphoma (Hodgkin's)-1,False
+tTMA2,26,Lymphoma (Hodgkin's),,Lymphoma (Hodgkin's)-1,False
+tTMA2,27,Lymphoma (Non-Hodgkin's),,Lymphoma (Non-Hodgkin's)-1,False
+tTMA2,28,Lymphoma (Non-Hodgkin's),,Lymphoma (Non-Hodgkin's)-1,False
+tTMA2,29,Lymphoma (B-cell; Lymph node),,Lymphoma (B-cell; Lymph node)-1,False
+tTMA2,30,Lymphoma (B-cell; Lymph node),,Lymphoma (B-cell; Lymph node)-1,False
+tTMA2,31,Liposarcoma,,Liposarcoma-1,False
+tTMA2,32,Liposarcoma,,Liposarcoma-1,False
+tTMA2,33,Testicular cancer,,Testicular cancer-1,False
+tTMA2,34,Testicular cancer,,Testicular cancer-1,False
+tTMA2,35,BrC (DCIS grade 2),,BrC (DCIS grade 2)-1,False
+tTMA2,36,BrC (DCIS grade 2),,BrC (DCIS grade 2)-1,False
+tTMA2,37,BrC (DCIS grade 3),,BrC (DCIS grade 3)-2,False
+tTMA2,38,BrC (DCIS grade 3),,BrC (DCIS grade 3)-2,False
+tTMA2,39,BrC (Invasive),,BrC (Invasive)-3,False
+tTMA2,40,BrC (Invasive),,BrC (Invasive)-3,False
+tTMA2,41,Kidney cancer,,Kidney cancer-1,False
+tTMA2,42,Kidney cancer,,Kidney cancer-1,False
+tTMA2,43,SCC,,SCC-1,False
+tTMA2,44,SCC,,SCC-1,False
+tTMA2,45,SCC,,SCC-1,False
+tTMA2,46,Mel,,Mel-1,False
+tTMA2,47,Mel,,Mel-2,False
+tTMA2,48,Mel,,Mel-2,False
+tTMA2,49,Marker (Spleen),,,True
+tTMA2,50,Marker (Liver),,,True
+tTMA2,51,Marker (Liver),,,True
+nTMA,1,Pancreas,,,False
+nTMA,2,Pancreas,,,False
+nTMA,3,Pancreas,,,False
+nTMA,4,Prostate,,,False
+nTMA,5,Prostate,,,False
+nTMA,6,Prostate,,,False
+nTMA,7,Renal,,,False
+nTMA,8,Renal,,,False
+nTMA,9,Bladder,,,False
+nTMA,10,Bladder,,,False
+nTMA,11,Ovary,,,False
+nTMA,12,Ovary,,,False
+nTMA,13,Lung,,,False
+nTMA,14,Lung,,,False
+nTMA,15,Lung,,,False
+nTMA,16,Colon,,,False
+nTMA,17,Colon,,,False
+nTMA,18,Colon,,,False
+nTMA,19,Kidney,,,False
+nTMA,20,Kidney,,,False
+nTMA,21,Kidney,,,False
+nTMA,22,Heart,,,False
+nTMA,23,Heart,,,False
+nTMA,24,Heart,,,False
+nTMA,25,Tonsil,,,False
+nTMA,26,Tonsil,,,False
+nTMA,27,Tonsil,,,False
+nTMA,28,Liver,,,False
+nTMA,29,Liver,,,False
+nTMA,30,Liver,,,False
+nTMA,31,Spleen,,,False
+nTMA,32,Spleen,,,False
+nTMA,33,Spleen,,,False
+nTMA,34,Lymph node,,,False
+nTMA,35,Lymph node,,,False
+nTMA,36,Lymph node,,,False
+nTMA,37,Thyroid,,,False
+nTMA,38,Thyroid,,,False
+nTMA,39,Thyroid,,,False
+nTMA,40,Breast,,,False
+nTMA,41,Breast,,,False
+nTMA,42,Breast,,,False
+nTMA,43,Skin,,,False
+nTMA,44,Skin,,,False
+nTMA,45,Skin,,,False
+nTMA,46,Marker,,,True
+nTMA,47,Marker,,,True
+nTMA,48,Marker,,,True

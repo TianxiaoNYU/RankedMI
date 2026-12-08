@@ -1,0 +1,25 @@
+{
+  "representative_rule": "medoid of each AP group under squared mean-centered W2 distance",
+  "representatives": {
+    "G1": "Zhuang-ABCA-1.020",
+    "G2": "Zhuang-ABCA-1.050",
+    "G3": "Zhuang-ABCA-1.088",
+    "G4": "Zhuang-ABCA-1.113"
+  },
+  "matched_pair_rule": "largest full-profile W2 among pairs with |mean difference| and |SD difference| < 0.005",
+  "matched_pair": [
+    "Zhuang-ABCA-1.027",
+    "Zhuang-ABCA-1.088"
+  ],
+  "matched_pairs": 86,
+  "matched_pair_full_W2": 0.09883639764048888,
+  "median_full_W2_all_pairs": 0.08866926892783658,
+  "all_pairs": 10731,
+  "composition_pair_rule": "largest full-profile W2 among pairs in the lowest 5% of total-variation distance between class fractions whose unshared eligible classes hold <0.2% of cells",
+  "composition_pair": [
+    "Zhuang-ABCA-1.009",
+    "Zhuang-ABCA-1.023"
+  ],
+  "composition_pair_tv": 0.03732508951525897,
+  "composition_pair_full_W2": 0.11385889916596034
+}

@@ -1,0 +1,26 @@
+{
+  "sections": 147,
+  "k": 10,
+  "min_cells": 10,
+  "fractions": [
+    0.75,
+    0.5,
+    0.25
+  ],
+  "label_noise": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "replicates": 3,
+  "radius_mm": 0.046607792,
+  "reference_boundaries_mm": [
+    2.2303530263565294,
+    6.127767950897921,
+    9.054190555439764
+  ],
+  "radius_isolated_cells": 4617,
+  "cells": 2846908,
+  "radius_median_degree": 10.0,
+  "max_deviation_from_stored_profiles": 0.00024728543340872544
+}

@@ -1,0 +1,24 @@
+{
+ "depths": [
+  12,
+  20,
+  30
+ ],
+ "k": 10,
+ "min_cells": 10,
+ "min_core_cells": 200,
+ "min_counts": 10,
+ "components": 30,
+ "fit_cells": 40000,
+ "min_section_cells": 20000,
+ "permutations": 999,
+ "sections": 15,
+ "excluded": [
+  "2023_merscope_breast_nTMA",
+  "2023_merscope_lung_nTMA",
+  "2024_merscope_breast_tTMA2"
+ ],
+ "versions": {
+  "rankedmi": "0.1.0"
+ }
+}

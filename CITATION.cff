@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the ranked Moran profile manuscript when using this package, these data or scripts."
+type: software
+title: "RankedMI: the rankedmi package and analysis scripts for ranked Moran's I profiles"
+version: 0.1.0
+license: MIT
+authors:
+  - family-names: Zhao
+    given-names: Tianxiao
+  - family-names: Fenyö
+    given-names: David
+preferred-citation:
+  type: article
+  title: "Ranked Moran's I profiles for comparing tissue organization without matched cell-type labels"
+  authors:
+    - family-names: Zhao
+      given-names: Tianxiao
+    - family-names: Fenyö
+      given-names: David
